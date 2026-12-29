@@ -10,3 +10,4 @@ All of my AICT lab tasks of my first semester
 **Ms-Word:** Lab task 1  
 **Ms-Excel:** Lab task 2 i-ii  
 **Snap! programming:** Lab task 3-6  
+Local check
